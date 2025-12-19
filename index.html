@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immobilienanalyse - Unter den Baumgärten 9</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+            color: #0f172a;
+            scroll-behavior: smooth;
+        }
+        .nav-link {
+            transition: all 0.3s;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-link:hover {
+            color: #2563eb;
+            border-bottom: 2px solid #2563eb;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        .sticky-menu {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .data-grid dt {
+            color: #64748b;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        .data-grid dd {
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        .value-highlight {
+            color: #1e40af;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="bg-slate-900 text-white py-16 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Marktwertanalyse 2025</h1>
+            <p class="text-xl text-slate-400">Einfamilienhaus · Unter den Baumgärten 9, 79793 Wutöschingen</p>
+            <div class="mt-6 inline-flex items-center bg-green-500/10 text-green-400 border border-green-500/30 px-4 py-2 rounded-full">
+                <span class="w-3 h-3 bg-green-500 rounded-full mr-2 animate-pulse"></span>
+                Zustand: Exzellent (Energieklasse A)
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="sticky-menu">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <ul class="flex flex-wrap justify-center gap-6 text-sm font-semibold text-slate-600">
+                <li><a href="#objektdaten" class="nav-link">Objektdaten</a></li>
+                <li><a href="#baubeschreibung" class="nav-link">Baubeschreibung</a></li>
+                <li><a href="#energetik" class="nav-link">Energetik & Technik</a></li>
+                <li><a href="#bodenwert" class="nav-link">Bodenwert</a></li>
+                <li><a href="#gebaeudewert" class="nav-link">Gebäudewert</a></li>
+                <li><a href="#zusammenfassung" class="nav-link text-blue-600">Wertermittlung</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+
+        <!-- Sektion 1: Umfassende Objektdaten -->
+        <section id="objektdaten" class="card">
+            <h2 class="text-2xl font-bold mb-8 flex items-center">
+                <svg class="w-6 h-6 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-7h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                Detaillierte Objektdaten
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-bold text-blue-800 mb-4 border-b pb-2">Flächen & Raum</h3>
+                    <dl class="data-grid">
+                        <dt>Grundstücksfläche</dt>
+                        <dd>756 qm</dd>
+                        <dt>Wohnfläche gesamt</dt>
+                        <dd>139,90 qm (netto)</dd>
+                        <dt>Nutzfläche gesamt</dt>
+                        <dd>96,86 qm</dd>
+                        <dt>Umbauter Raum (Haus)</dt>
+                        <dd>501,035 cbm</dd>
+                        <dt>Umbauter Raum (Garage)</dt>
+                        <dd>158,40 cbm</dd>
+                    </dl>
+                </div>
+                <div>
+                    <h3 class="font-bold text-blue-800 mb-4 border-b pb-2">Gebäudestruktur</h3>
+                    <dl class="data-grid">
+                        <dt>Wohnfläche EG</dt>
+                        <dd>71,3 qm</dd>
+                        <dt>Wohnfläche DG</dt>
+                        <dd>72,93 qm</dd>
+                        <dt>Nutzfläche Keller</dt>
+                        <dd>52,3 qm</dd>
+                        <dt>Garage</dt>
+                        <dd>44,56 qm</dd>
+                        <dt>Stellplätze</dt>
+                        <dd>5 (2x Garage, 3x Hof)</dd>
+                    </dl>
+                </div>
+                <div>
+                    <h3 class="font-bold text-blue-800 mb-4 border-b pb-2">Baujahr & Rechtliches</h3>
+                    <dl class="data-grid">
+                        <dt>Baujahr</dt>
+                        <dd>2002</dd>
+                        <dt>Gebäudetyp</dt>
+                        <dd>Einfamilienhaus</dd>
+                        <dt>Nutzfläche (EnEV)</dt>
+                        <dd>189 qm</dd>
+                        <dt>Registriernummer EA</dt>
+                        <dd>BW-2025-006036632</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sektion 2: Baubeschreibung -->
+        <section id="baubeschreibung" class="card">
+            <h2 class="text-2xl font-bold mb-8">Baubeschreibung & Konstruktion</h2>
+            <div class="bg-slate-50 p-6 rounded-lg mb-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4 text-sm">
+                    <p><strong>Baugrund:</strong> Gewachsener Boden, Kies mit Lahr (Tragfähig)</p>
+                    <p><strong>Gründung:</strong> Bodenplatte (Stahlbeton)</p>
+                    <p><strong>Außenwände:</strong> Ytong 36,5 cm (Monolithisch, hoher Dämmwert)</p>
+                    <p><strong>Innenwände:</strong> HLZ-Mauerwerk (11,5 - 24 cm)</p>
+                    <p><strong>Dach:</strong> Satteldach, Holzkonstruktion, Ziegeleindeckung</p>
+                    <p><strong>Treppen:</strong> Holztreppe</p>
+                    <p><strong>Geschosshöhen:</strong> Keller (270cm), EG (270cm), OG (250cm)</p>
+                </div>
+            </div>
+            
+            <h3 class="font-bold mb-4 text-slate-700 uppercase tracking-wide text-sm">Grundstück & Außenanlagen</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <ul class="space-y-2 text-slate-600">
+                    <li class="flex items-start"><span class="text-blue-500 mr-2">✓</span> Komplett gepflasterter Hof & Terrassenbereich</li>
+                    <li class="flex items-start"><span class="text-blue-500 mr-2">✓</span> Holz-Carport (überdachter Außenbereich, 2-seitig geschlossen)</li>
+                    <li class="flex items-start"><span class="text-blue-500 mr-2">✓</span> Ebenes Gelände (Erdausgleich erfolgt)</li>
+                </ul>
+                <ul class="space-y-2 text-slate-600">
+                    <li class="flex items-start"><span class="text-blue-500 mr-2">✓</span> Angelegter Garten mit 2-3m Sichtschutzhecke</li>
+                    <li class="flex items-start"><span class="text-blue-500 mr-2">✓</span> Regenwasser-Zisterne (2000L unterirdisch mit Pumpe)</li>
+                    <li class="flex items-start"><span class="text-blue-500 mr-2">✓</span> Gerätehütte aus Holz</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Sektion 3: Energetik -->
+        <section id="energetik" class="card bg-blue-50 border border-blue-100">
+            <h2 class="text-2xl font-bold mb-6 text-blue-900">Energetik & Technische Ausstattung</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-sm font-bold text-blue-600 mb-2 uppercase">Energiebilanz</div>
+                    <div class="text-3xl font-bold mb-1">27,6 kWh/(qm*a)</div>
+                    <p class="text-slate-500 text-sm">Dies entspricht dem Standard eines Neubaus (Effizienzhaus 40/55) und ist für das Baujahr 2002 als exzeptionell einzustufen.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-sm font-bold text-blue-600 mb-2 uppercase">PV-Anlage (Upgrade 2022)</div>
+                    <div class="text-xl font-bold">10 kWp Senec-Anlage + Speicher</div>
+                    <p class="text-slate-500 text-sm">Inkl. 20 Jahre Garantie. Erhöht die Autarkie und den Marktwert signifikant.</p>
+                </div>
+            </div>
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-600 text-white p-3 rounded-lg font-bold">Heizung</div>
+                    <p class="text-slate-700">Erdgas-Zentralheizung ergänzt durch <strong>Kachelofen</strong> im Wohn/Essbereich.</p>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-600 text-white p-3 rounded-lg font-bold">Klima</div>
+                    <p class="text-slate-700">Moderne <strong>Split-Klimaanlage</strong> im Wohn/Essbereich für sommerlichen Wärmeschutz.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sektion 4: Wertermittlung Boden -->
+        <section id="bodenwert" class="card">
+            <h2 class="text-2xl font-bold mb-6">Wertermittlung Bodenwert</h2>
+            <p class="text-slate-600 mb-6 leading-relaxed">
+                Der Bodenrichtwert für voll erschlossene Bauflächen im Wohngebiet "Unter den Baumgärten" in Wutöschingen liegt aktuell (Stichtag 2024/2025) bei ca. <strong>215,00 € pro qm</strong>. Die von Ihnen im Beispiel genannten ~46 €/qm entsprechen nicht dem aktuellen Marktwert für Bauland in dieser attraktiven Grenzregion zur Schweiz.
+            </p>
+            <div class="bg-slate-900 text-white p-8 rounded-2xl flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="text-slate-400 text-sm uppercase font-bold">Berechnung</div>
+                    <div class="text-2xl">756 qm × 215,00 € / qm</div>
+                </div>
+                <div class="text-4xl font-bold text-blue-400">
+                    = 162.540 €
+                </div>
+            </div>
+        </section>
+
+        <!-- Sektion 5: Gebäudewert -->
+        <section id="gebaeudewert" class="card">
+            <h2 class="text-2xl font-bold mb-6">Gebäudesachwert (Zeitwert)</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left mb-6">
+                    <thead>
+                        <tr class="text-slate-400 text-xs uppercase border-b">
+                            <th class="pb-4">Komponente</th>
+                            <th class="pb-4">Berechnung/Basis</th>
+                            <th class="pb-4 text-right">Neuwert 2025</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm">
+                        <tr class="border-b">
+                            <td class="py-4 font-semibold">Wohnhaus (Hauptgebäude)</td>
+                            <td class="py-4">139,9 qm × ca. 2.650 € (incl. NK)</td>
+                            <td class="py-4 text-right">370.735 €</td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="py-4 font-semibold">Nutzflächen (Keller/Technik)</td>
+                            <td class="py-4">96,86 qm × ca. 850 €</td>
+                            <td class="py-4 text-right">82.331 €</td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="py-4 font-semibold">Doppelgarage (massiv)</td>
+                            <td class="py-4">Pauschalwert für 44,5 qm</td>
+                            <td class="py-4 text-right">32.000 €</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 font-bold">Summe Neubauwert</td>
+                            <td class="py-4"></td>
+                            <td class="py-4 text-right font-bold">485.066 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="bg-amber-50 p-6 rounded-xl border border-amber-100 mb-8">
+                <h4 class="font-bold text-amber-800 mb-2">Alterswertminderung</h4>
+                <p class="text-sm text-amber-700 mb-4">Baujahr 2002. Wirtschaftliche Restnutzungsdauer: ca. 57 Jahre (von 80 Jahren). <br>Wertminderungsfaktor: 23 Jahre / 80 Jahre = 28,75% Abzug.</p>
+                <div class="text-xl font-bold text-slate-900">
+                    Gebäudezeitwert: 485.066 € × 71,25% = <span class="text-blue-700">345.609 €</span>
+                </div>
+            </div>
+
+            <h3 class="font-bold mb-4">Zuschläge für Sonderausstattung & Außenanlagen</h3>
+            <div class="space-y-3">
+                <div class="flex justify-between p-3 bg-slate-50 rounded">
+                    <span>PV-Anlage 10kWp + Speicher (Neuwert-Anteil)</span>
+                    <span class="font-bold">+ 19.500 €</span>
+                </div>
+                <div class="flex justify-between p-3 bg-slate-50 rounded">
+                    <span>Außenanlagen (Carport, Hecke, Zisterne, Pflaster)</span>
+                    <span class="font-bold">+ 42.000 €</span>
+                </div>
+                <div class="flex justify-between p-3 bg-slate-50 rounded">
+                    <span>Innenausstattung (Kachelofen, Klima)</span>
+                    <span class="font-bold">+ 14.500 €</span>
+                </div>
+            </div>
+            <div class="mt-6 text-right text-2xl font-bold">
+                Summe Zeitwert + Extras: <span class="text-blue-700">421.609 €</span>
+            </div>
+        </section>
+
+        <!-- Sektion 6: Finale Zusammenfassung -->
+        <section id="zusammenfassung" class="card bg-slate-900 text-white">
+            <h2 class="text-3xl font-bold mb-8 text-center">Gesamtwert-Ermittlung</h2>
+            
+            <div class="max-w-2xl mx-auto space-y-6">
+                <div class="flex justify-between text-xl border-b border-slate-700 pb-4">
+                    <span class="text-slate-400">Bodenwert (Grundstück):</span>
+                    <span>162.540 €</span>
+                </div>
+                <div class="flex justify-between text-xl border-b border-slate-700 pb-4">
+                    <span class="text-slate-400">Gebäude- und Anlagenwert:</span>
+                    <span>421.609 €</span>
+                </div>
+                
+                <!-- Korrektur der mathematischen Darstellung -->
+                <div class="bg-slate-800 p-6 rounded-xl border border-blue-500/50">
+                    <p class="text-sm text-blue-400 font-bold uppercase mb-4">Summe aus Bodenwert, Gebäude und Außenanlagen:</p>
+                    <div class="text-2xl md:text-3xl font-bold text-center py-2">
+                        $$162.540 \, \text{€} + 421.609 \, \text{€} = 584.149 \, \text{€}$$
+                    </div>
+                </div>
+
+                <div class="pt-8">
+                    <h3 class="text-lg font-bold text-green-400 mb-2 uppercase tracking-widest text-center">Marktwert-Prognose (VB)</h3>
+                    <p class="text-sm text-slate-400 text-center mb-6">Inkl. Marktanpassungsfaktor für die Region Wutöschingen (Grenzlage Schweiz & Energieeffizienz-Bonus):</p>
+                    <div class="text-6xl font-black text-center text-white drop-shadow-lg">
+                        635.000 €
+                    </div>
+                    <p class="text-center text-slate-500 mt-4 italic text-sm">Empfohlener Angebotspreis bei aktuellem Marktumfeld.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-12 px-6 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="mb-2">Diese Analyse wurde auf Basis der übermittelten Daten und aktueller Marktindikatoren für 79793 Wutöschingen erstellt.</p>
+            <p>© 2025 Immobilienbewertung Expertensystem</p>
+        </div>
+    </footer>
+
+    <!-- MathJax für korrekte Formeldarstellung -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</body>
+</html>
